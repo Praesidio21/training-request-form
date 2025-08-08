@@ -1,0 +1,306 @@
+[
+  {
+    "id": "1751930069181",
+    "data": {
+      "employeeName": "Juan Dela Cruz",
+      "position": "Marketing Specialist",
+      "department": "FIN",
+      "trainingType": "Internal",
+      "courseTitle": "Advanced Digital Marketing Strategies",
+      "datetime": "2025-07-15T09:00:00",
+      "venue": "ABC Convention Center, New York",
+      "purpose": "To enhance skills in SEO, social media marketing, and campaign analytics.",
+      "cost": "750",
+      "requestedBy": "James Carter",
+      "notedBy": "Linda Stone",
+      "contract": "YES",
+      "budget": "YES",
+      "remarks": "Approved. Employee to submit report post-training.",
+      "dateOfRequest": "2025-07-07"
+    },
+    "attendees": [
+      {
+        "name": "Daniel Kim",
+        "position": "Content Strategist",
+        "department": "FIN"
+      },
+      {
+        "name": "Ethan Wells",
+        "position": "Social Media Coordinator",
+        "department": "FIN"
+      }
+    ],
+    "approvals": [
+      {
+        "name": "EJN ABRIAM",
+        "role": "Dept Head-HRGA"
+      },
+      {
+        "name": "RLZ COLOMA",
+        "role": "VP-Corporate"
+      },
+      {
+        "name": "M MATSUO",
+        "role": "EVP-Treasurer"
+      }
+    ],
+    "submittedAt": "2025-07-07T23:14:31.271Z",
+    "status": "Pending Dept Head-HRGA Approval",
+    "hrSignedOff": false
+  },
+  {
+    "id": "1751935054593",
+    "data": {
+      "employeeName": "Alex Tan",
+      "position": "Systems Administrator",
+      "department": "FIN",
+      "trainingType": "External",
+      "courseTitle": "Cybersecurity Threat Detection and Prevention",
+      "datetime": "2025-07-16T10:00",
+      "venue": "TechBridge Training Center, San Francisco",
+      "purpose": "To strengthen the team's ability to detect and respond to modern cybersecurity threats.",
+      "cost": "1200",
+      "requestedBy": "Samantha Reyes",
+      "notedBy": "Robert Lin",
+      "contract": "YES",
+      "budget": "YES",
+      "remarks": "Priority training due to recent security audits. Post-training certification required.",
+      "dateOfRequest": "2025-07-08"
+    },
+    "attendees": [
+      {
+        "name": "Alex Tan",
+        "position": "Systems Administrator",
+        "department": "FIN"
+      },
+      {
+        "name": "Bryan Ortega",
+        "position": "Network Engineer",
+        "department": "FIN"
+      },
+      {
+        "name": "Jared Cole",
+        "position": "Security Analyst",
+        "department": "FIN"
+      }
+    ],
+    "approvals": [
+      {
+        "name": "EJN ABRIAM",
+        "role": "Dept Head-HRGA"
+      },
+      {
+        "name": "RLZ COLOMA",
+        "role": "VP-Corporate"
+      },
+      {
+        "name": "M MATSUO",
+        "role": "EVP-Treasurer"
+      }
+    ],
+    "submittedAt": "2025-07-08T00:39:50.305Z",
+    "status": "Pending Dept Head-HRGA Approval",
+    "hrSignedOff": false
+  },
+  {
+    "id": "1752733326773",
+    "data": {
+      "employeeName": "KE Medalla",
+      "position": "IT Staff",
+      "department": "FIN",
+      "trainingType": "External",
+      "courseTitle": "CyberSec",
+      "datetime": "2025-07-18T09:00",
+      "venue": "Calamba City",
+      "purpose": "Talk",
+      "cost": "1000",
+      "requestedBy": "KE Medalla",
+      "notedBy": "NM Oruga",
+      "contract": "",
+      "budget": "",
+      "remarks": "",
+      "dateOfRequest": "2025-07-17"
+    },
+    "attendees": [
+      {
+        "name": "KE Medalla",
+        "position": "IT Staff",
+        "department": "FIN"
+      },
+      {
+        "name": "NM Oruga",
+        "position": "Section Specialist",
+        "department": "FIN"
+      }
+    ],
+    "approvals": [
+      {
+        "name": "EJN ABRIAM",
+        "role": "Dept Head-HRGA"
+      },
+      {
+        "name": "RLZ COLOMA",
+        "role": "VP-Corporate"
+      },
+      {
+        "name": "M MATSUO",
+        "role": "EVP-Treasurer"
+      }
+    ],
+    "submittedAt": "2025-07-17T06:22:09.211Z",
+    "status": "Pending Dept Head-HRGA Approval",
+    "hrSignedOff": true
+  },
+  {
+    "id": "1752733343478",
+    "data": {
+      "employeeName": "KE Medalla",
+      "position": "IT Staff",
+      "department": "FIN",
+      "trainingType": "External",
+      "courseTitle": "CyberSec",
+      "datetime": "2025-07-18T09:00",
+      "venue": "Calamba City",
+      "purpose": "Talk",
+      "cost": "1000",
+      "requestedBy": "KE Medalla",
+      "notedBy": "NM Oruga",
+      "contract": "",
+      "budget": "",
+      "remarks": "",
+      "dateOfRequest": "2025-07-17"
+    },
+    "attendees": [
+      {
+        "name": "KE Medalla",
+        "position": "IT Staff",
+        "department": "FIN"
+      },
+      {
+        "name": "NM Oruga",
+        "position": "Section Specialist",
+        "department": "FIN"
+      }
+    ],
+    "approvals": [
+      {
+        "name": "EJN ABRIAM",
+        "role": "Dept Head-HRGA"
+      },
+      {
+        "name": "RLZ COLOMA",
+        "role": "VP-Corporate"
+      },
+      {
+        "name": "M MATSUO",
+        "role": "EVP-Treasurer"
+      }
+    ],
+    "submittedAt": "2025-07-17T06:22:24.316Z",
+    "status": "Pending Dept Head-HRGA Approval",
+    "hrSignedOff": true
+  },
+  {
+    "id": "1752733459790",
+    "data": {
+      "employeeName": "KE Medalla",
+      "position": "IT Staff",
+      "department": "FIN",
+      "trainingType": "External",
+      "courseTitle": "CyberSec",
+      "datetime": "2025-07-18T09:00",
+      "venue": "Calamba City",
+      "purpose": "talk",
+      "cost": "1000",
+      "requestedBy": "KE Medalla",
+      "notedBy": "NM Oruga",
+      "contract": "",
+      "budget": "",
+      "remarks": "",
+      "dateOfRequest": "2025-07-17"
+    },
+    "attendees": [
+      {
+        "name": "KE Medalla",
+        "position": "IT Staff",
+        "department": "FIN"
+      },
+      {
+        "name": "NM Oruga",
+        "position": "Section Specialist",
+        "department": "FIN"
+      }
+    ],
+    "approvals": [
+      {
+        "name": "EJN ABRIAM",
+        "role": "Dept Head-HRGA"
+      },
+      {
+        "name": "RLZ COLOMA",
+        "role": "VP-Corporate"
+      },
+      {
+        "name": "M MATSUO",
+        "role": "EVP-Treasurer"
+      }
+    ],
+    "submittedAt": "2025-07-17T06:24:20.869Z",
+    "status": "Pending Dept Head-HRGA Approval",
+    "hrSignedOff": true
+  },
+  {
+    "id": "1752733850659",
+    "data": {
+      "employeeName": "MFD CARINGAL",
+      "position": "HR ASSISTANT",
+      "department": "HR",
+      "trainingType": "External",
+      "courseTitle": "Course Testing",
+      "datetime": "2025-07-18T14:30",
+      "venue": "Calamba City",
+      "purpose": "TEST",
+      "cost": "1000",
+      "requestedBy": "MIKAY",
+      "notedBy": "N MICOSA",
+      "contract": "YES",
+      "budget": "YES",
+      "remarks": "asasasdw",
+      "dateOfRequest": "2025-07-17"
+    },
+    "attendees": [
+      {
+        "name": "MFD CARINGAL",
+        "position": "HR ASSISTANT",
+        "department": "HR"
+      },
+      {
+        "name": "MIKAY",
+        "position": "HR",
+        "department": "HR"
+      },
+      {
+        "name": "MIGS",
+        "position": "IT STAFF",
+        "department": "FIN"
+      }
+    ],
+    "approvals": [
+      {
+        "name": "EJN ABRIAM",
+        "role": "Dept Head-HRGA"
+      },
+      {
+        "name": "RLZ COLOMA",
+        "role": "VP-Corporate"
+      },
+      {
+        "name": "M MATSUO",
+        "role": "EVP-Treasurer"
+      }
+    ],
+    "submittedAt": "2025-07-17T06:30:52.027Z",
+    "status": "Pending Dept Head-HRGA Approval",
+    "hrSignedOff": false
+  }
+]

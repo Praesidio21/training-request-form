@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Approval Sheet</title>
+        <link rel="stylesheet" href="approval.css">
+        <link rel="icon" href="images/favicon.ico" type="image/png">
+    </head>
+    <body>
+        <div class="form-wrapper">
+            <div class="header">
+                <img src="images/logo.png" alt="ATC LOGO" /> 
+                <div class="logo-text"><br></div>
+            </div>
+            <div class="form-container">
+                <table class="form-table">
+                    <tr>
+                        <td colspan="4" class="form-title">
+                            TRAINING REQUEST
+                        </td>
+                    </tr>
+                </table>
+                <table class="form-table">
+                    <tr>
+                        <td colspan="1" class="bold-text">Employee Name</td>
+                        <td colspan="2"><div id="employeeName" class="print-field-flat"></div></td>
+                        <td colspan="1" class="bold-text">Position</td>
+                        <td colspan="2"><div id="position" class="print-field-flat"></div></td>
+                    </tr>
+                    <tr>
+                        <td colspan="1" class="bold-text">Department</td>
+                        <td colspan="2"><div id="department" class="print-field-flat"></div></td>
+                        <td colspan="1" class="bold-text">Date of Request</td>
+                        <td colspan="2"><div id="dateOfRequest" class="print-field-flat"></div></td>
+                    </tr>
+                </table >
+                <table class="form-table">
+                    <tr>
+                        <td class="empty-row"></td>
+                    </tr>
+                </table>
+                <table class="form-table">
+                    <tr><td colspan="6" class="header-row bold-text">TRAINING DETAILS</td></tr>
+                    <tr>
+                        <td colspan="6">
+                            <div class="training-type-row">
+                                <label><input type="checkbox" id="internalCheckbox" disabled> INTERNAL</label>
+                                <label><input type="checkbox" id="externalCheckbox" disabled> EXTERNAL</label>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr id="subheader" class="form-semi-title">
+                        <td colspan="3">Name of Attendee(s)</td>
+                        <td colspan="2">Position</td>
+                        <td>Department</td>
+                    </tr>
+                    <tr id="attendees"></tr>
+                    <tr>
+                        <td colspan="6">
+                            <span class="bold-text">Course Title:</span><br>
+                            <div id="courseTitle" class="print-field"></div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td colspan="2">
+                            <span class="bold-text">Date/Time:</span><br>
+                            <div id="datetime" class="print-field"></div>
+                        </td>
+                        <td colspan="4">
+                            <span class="bold-text">Venue:</span><br>
+                            <div id="venue" class="print-field"></div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td colspan="6">
+                            <span class="bold-text">Purpose:</span><br>
+                            <div id="purpose" class="print-field-long"></div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td colspan="6">
+                            <div class="cost-row">
+                                <span class="bold-text">Total Cost of Training:</span><br>
+                                <div id="cost" class="print-field-flat"></div>
+                            </div>
+                        </td>
+                    </tr>
+                </table>
+                <table class="form-table">
+                    <tr>
+                        <td colspan="3">
+                            <div class="signature-row">
+                                <div class="bold-text"><i>Requested By:</i></div>
+                                <div id="requestedBy" class="sign-print-field center-text sign-area"></div>
+                            </div>
+                        </td>
+                        <td colspan="3">
+                            <div class="signature-row">
+                            <div class="bold-text"><i>Noted By:</i></div>
+                            <div id="notedBy" class="sign-print-field center-text sign-area"></div>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td colspan="3" class="center-text">Signature Over Printed Name / Date</td>
+                        <td colspan="3" class="center-text">Department Manager/Division Head / Date</td>
+                    </tr>
+                </table>
+                <table class="form-table">
+                    <tr>
+                        <td class="empty-row"></td>
+                    </tr>
+                </table>
+                <table class="form-table">
+                    <tr class="center-text">
+                        <td colspan="10" class="bold-text">TO BE FILLED OUT BY HUMAN RESOURCES SECTION<br></td>
+                    </tr>
+                    <tr class="center-text">
+                        <td colspan="3">Please Check:</td>
+                        <td>YES</td>
+                        <td>NO</td>
+                        <td>N/A</td>
+                        <td colspan="4">REMARKS</td>
+                    </tr>
+                    <tr>
+                        <td colspan="3">Binding Contract</td>
+                        <td class="center-text"><input type="checkbox" id="contractyes" disabled></td>
+                        <td class="center-text"><input type="checkbox" id="contractno" disabled></td>
+                        <td class="center-text"><input type="checkbox" id="contractn/a" disabled></td>
+                        <td colspan="4" rowspan="2"><div id="remarks" class="print-field-long" ></div></td>
+                    </tr>
+                    <tr>
+                        <td colspan="3">Included in Budget</td>
+                        <td class="center-text"><input type="checkbox" id="budgetyes" disabled></td>
+                        <td class="center-text"><input type="checkbox" id="budgetno" disabled></td>
+                        <td class="center-text"><input type="checkbox" id="budgetn/a" disabled></td>
+                    </tr>
+                </table>
+                <table class="form-table">
+                    <tr>
+                        <td class="empty-row"></td>
+                    </tr>
+                </table>
+                <table class="form-table">
+                    <tr><td colspan="3" class="bold-text"><i>Approved by:</i></td></tr>
+                    <tr>
+                        <td>
+                            <div id="signatory1name" class="sign-print-field center-text signature-row sign-area"></div>
+                            <div id="signatory1details" class="sign-print-field center-text signature-row"></div>
+                        </td>
+                        <td>
+                            <div id="signatory2name" class="sign-print-field center-text signature-row sign-area"></div>
+                            <div id="signatory2details" class="sign-print-field center-text signature-row"></div>
+                        </td>
+                        <td>
+                            <div id="signatory3name" class="sign-print-field center-text signature-row sign-area"></div>
+                            <div id="signatory3details" class="sign-print-field center-text signature-row"></div>
+                        </td>
+                    </tr>
+                </table>
+            </div>
+            <div class="footer-row" style="margin-top: 30px;margin-bottom: 20px;">
+                <div class="header-buttons">
+                    <button id="openModalBtn" class="signModalBtn" >SIGN / EDIT</button>
+                    <button id="exportPDFBtn" class="exportPDFBtn" >DOWNLOAD PDF</button>
+                </div>
+            </div>
+        </div>
+        <div id="modalOverlay" class="modal-overlay">
+            <div class="modal">
+                <div class="modal-header">
+                    <img src="images/logo.png" alt="ATC LOGO" class="logo" /> 
+                    <button id="closeModalBtn" class="close-btn">&times;</button>
+                </div>
+                <div class="form-section">
+                    <div class="form-group">
+                        <label for="contract">Contract Binding:</label>
+                        <select name="contract" id="contract" required>
+                        <option value="">----</option>
+                        <option>YES</option>
+                        <option>NO</option>
+                        <option>N/A</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="budget">Included in Budget:</label>
+                        <select name="budget" id="budget" required>
+                        <option value="">----</option>
+                        <option>YES</option>
+                        <option>NO</option>
+                        <option>N/A</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label for="remarks">Remarks:</label>
+                        <textarea name="remarks" id="remarks" placeholder="Remarks" maxlength="128" required></textarea>
+                    </div>
+                        <button id="submitModalBtn" class="submit-btn">SAVE</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+        <script src="approval.js"></script>
+    </body>
+</html>

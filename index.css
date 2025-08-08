@@ -1,0 +1,78 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 65px;
+  background: linear-gradient(to bottom right, #e93e3e, #ffffff);
+}
+
+.form-wrapper {
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #000000;
+  max-width: 800px;
+  margin: auto;
+}
+
+h1 {
+  font-size: 25px;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.form-section {
+  margin-bottom: 15px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+input, select, textarea {
+  padding: 8px;
+  border: 1px solid #6c39bd;
+  border-radius: 5px;
+  flex: 1;
+  min-width: 150px;
+}
+
+textarea {
+  flex-basis: 100%;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 5px 5px 5px 0;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  color: rgb(0, 0, 0);
+}
+
+button.submit-btn {
+  background-color: #007BFF;
+  color: #ffffff;
+}
+
+button.homepage {
+  background-color: rgb(107, 188, 107);
+}
+
+#preview-container {
+  background: rgb(192, 128, 128);
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #ccc;
+  max-width: 800px;
+  margin: 40px auto;
+}
+
+.error-message {
+      color: #b00020;
+      font-size: 1.5rem;
+      font-weight: bold;
+      text-align: center;
+      padding: 20px;
+      background-color: #ffe6e6;
+      border: 2px solid #ff4d4d;
+      border-radius: 8px;
+      margin-top: 30px;
+    }
